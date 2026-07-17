@@ -1,0 +1,16 @@
+{
+  "name": "node-js--backend",
+  "version": "1.0.0",
+  "description": "a backend for preparation",
+  "keywords": [
+    "javascript",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Abhishek Mishra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
